@@ -1,0 +1,6 @@
+@VitoEShop.API_HostAddress = http://localhost:5237
+
+GET {{VitoEShop.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,92 @@
+Vito/
+│
+├── frontend/                          # Next.js 15 + Tailwind 4 + shadcn/ui
+│   ├── app/
+│   │   ├── layout.tsx, page.tsx, head.tsx, globals.css
+│   │   ├── about/, blog/[slug]/, cart/, category/[slug]/, checkout/, search/
+│   │   ├── login/, register/
+│   │   ├── products/[slug]/
+│   │   ├── account/
+│   │   │   ├── page.tsx
+│   │   │   ├── profile/, addresses/, wishlist/
+│   │   │   └── orders/[id]/
+│   │   └── admin/
+│   │       ├── layout.tsx, page.tsx
+│   │       ├── categories/, users/, orders/[id]/, returns/[id]/,
+│   │       ├── promotions/
+│   │       └── products/ (page, ProductForm, new, [id])
+│   │
+│   ├── components/
+│   │   ├── header, footer, search-box, image-lightbox, theme-provider, reveal
+│   │   ├── product-card, product-images, variant-selector, add-to-cart
+│   │   ├── checkout-success, register-form
+│   │   ├── account-* (profile, wishlist, addresses…)
+│   │   ├── admin-* (shell, users, categories, orders…)
+│   │   └── ui/ (shadcn/ui primitives)
+│   │
+│   ├── hooks/
+│   │   └── use-auth
+│   │
+│   ├── types/
+│   ├── public/
+│   ├── styles/
+│   ├── certs/
+│   ├── next.config.mjs
+│   ├── tailwind.config.ts
+│   ├── tsconfig.json
+│   ├── package.json
+│   └── .env.local
+│
+│
+└── backend/                           # ASP.NET Core 8 API
+    ├── backend.sln
+    │
+    └── VitoEShop.API/
+        ├── Program.cs
+        ├── appsettings.json, appsettings.Development.json
+        ├── VitoEShop.API.csproj
+        │
+        ├── Controllers/
+        │   ├── AuthController
+        │   ├── AccountController
+        │   ├── BlogController
+        │   ├── CartController
+        │   ├── OrdersController
+        │   ├── ProductsController
+        │   ├── CategoriesController
+        │   ├── DevSeedController
+        │   ├── AdminCategoriesController
+        │   ├── AdminProductsController
+        │   ├── AdminOrdersController
+        │   ├── AdminUsersController
+        │   ├── AdminPromotionsController
+        │   └── AdminReturnsController
+        │
+        ├── Data/
+        │   ├── AppDbContext.cs
+        │   └── EfConfigurations.cs
+        │
+        ├── Models/
+        │   ├── Entities.cs
+        │   └── BlogPost.cs
+        │
+        ├── Options/
+        │   ├── JwtOptions.cs
+        │   └── MongoOptions.cs
+        │
+        ├── Extensions/
+        │   └── ImageUrlHelper.cs
+        │
+        ├── Migrations/
+        │   ├── InitialCreate.*
+        │   ├── AddReturnRequests.*
+        │   └── AppDbContextModelSnapshot.cs
+        │
+        ├── Properties/
+        │   └── launchSettings.json
+        │
+        ├── wwwroot/
+        │   └── .gitkeep
+        │
+        ├── bin/               # build output
+        └── obj/               # build artifacts

@@ -1,0 +1,495 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Coding\\Web development\\Vito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\adminreturnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\adminreturnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\extensions\\imageurlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\extensions\\imageurlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\migrations\\20251207185320_createforgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\migrations\\20251207185320_createforgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\data\\efconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\data\\efconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\adminpaymentmethodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\adminpaymentmethodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\adminpromotionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\adminpromotionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\devseedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\devseedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\vitoeshop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\vitoeshop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Coding\\Web development\\Vito\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\vitoeshop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\vitoeshop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\models\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\migrations\\20251112081732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\migrations\\20251112081732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|f:\\coding\\web development\\vito\\backend\\vitoeshop.api\\migrations\\20251120084859_paymentshippingmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B1E069-9649-1C61-A328-223AAD5C2D37}|backend\\VitoEShop.API\\VitoEShop.API.csproj|solutionrelative:backend\\vitoeshop.api\\migrations\\20251120084859_paymentshippingmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAywD8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:13:52.908Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1204970601:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1627928588:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1646721036:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251207185320_CreateForgetPassword.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251207185320_CreateForgetPassword.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Migrations\\20251207185320_CreateForgetPassword.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251207185320_CreateForgetPassword.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Migrations\\20251207185320_CreateForgetPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:53:21.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAUwAYBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:02:17.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Options\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Options\\JwtOptions.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Options\\JwtOptions.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Options\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:14:42.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminProductsController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminProductsController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AdminProductsController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminProductsController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AdminProductsController.cs",
+              "ViewState": "AgIAADcCAAAAAAAAAAAAAEkCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:56:45.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AccountController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAhwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:02:59.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminReturnsController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminReturnsController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AdminReturnsController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminReturnsController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AdminReturnsController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:32:35.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Services\\EmailSender.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Services\\EmailSender.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Services\\EmailSender.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Services\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:23:05.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Models\\Entities.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Models\\Entities.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Models\\Entities.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:08:30.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageUrlHelper.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Extensions\\ImageUrlHelper.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Extensions\\ImageUrlHelper.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Extensions\\ImageUrlHelper.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Extensions\\ImageUrlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:23:38.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EfConfigurations.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Data\\EfConfigurations.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Data\\EfConfigurations.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Data\\EfConfigurations.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Data\\EfConfigurations.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAUwLsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:23:10.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Program.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Program.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:10:02.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\appsettings.json",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\appsettings.json",
+              "RelativeToolTip": "backend\\VitoEShop.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T19:58:08.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminPaymentMethodsController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminPaymentMethodsController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AdminPaymentMethodsController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminPaymentMethodsController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AdminPaymentMethodsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:44:26.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\appsettings.Development.json",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\appsettings.Development.json",
+              "RelativeToolTip": "backend\\VitoEShop.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T19:58:06.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T19:59:18.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminPromotionsController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminPromotionsController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\AdminPromotionsController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\AdminPromotionsController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\AdminPromotionsController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAYwBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:20:17.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251120084859_PaymentShippingModule.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251120084859_PaymentShippingModule.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Migrations\\20251120084859_PaymentShippingModule.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251120084859_PaymentShippingModule.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Migrations\\20251120084859_PaymentShippingModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:48:59.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VitoEShop.API.csproj",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\VitoEShop.API.csproj",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\VitoEShop.API.csproj",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\VitoEShop.API.csproj",
+              "RelativeToolTip": "backend\\VitoEShop.API\\VitoEShop.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T04:21:32.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAqwJAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:21:26.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DevSeedController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\DevSeedController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\DevSeedController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\DevSeedController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\DevSeedController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwFsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:01:23.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Controllers\\BlogController.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:26:08.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T15:49:41.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VitoEShop.API.http",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\VitoEShop.API.http",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\VitoEShop.API.http",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\VitoEShop.API.http",
+              "RelativeToolTip": "backend\\VitoEShop.API\\VitoEShop.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-12T15:54:24.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Models\\BlogPost.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Models\\BlogPost.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Models\\BlogPost.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Models\\BlogPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:02:25.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAHsJAAAAAAAAAAAgwIQJAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-12T14:27:06.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251112081732_InitialCreate.cs",
+              "DocumentMoniker": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251112081732_InitialCreate.cs",
+              "RelativeDocumentMoniker": "backend\\VitoEShop.API\\Migrations\\20251112081732_InitialCreate.cs",
+              "ToolTip": "F:\\Coding\\Web development\\Vito\\backend\\VitoEShop.API\\Migrations\\20251112081732_InitialCreate.cs",
+              "RelativeToolTip": "backend\\VitoEShop.API\\Migrations\\20251112081732_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:17:32.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
